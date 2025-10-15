@@ -1,0 +1,305 @@
+[33mcommit e0bb4d1e20bf7c06ec14a96e91c150b759eb5e98[m
+Author: Ioannis Bakomichalis <giannismpak@outlook.com>
+Date:   Sun Feb 19 23:09:25 2023 +0200
+
+    Initial commit
+
+[33mcommit 095807e4a5bd748c03c48aca8f0569825ae15a7b[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Feb 21 00:50:58 2023 +0200
+
+    Upload pickle file for model SVM
+
+[33mcommit 3af827d7e011086470c0aa8cbdcbe8f1e12a605d[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Feb 21 00:51:38 2023 +0200
+
+    Upload pickle file for vectorizer TF-IDF
+
+[33mcommit b39ccbaa1a64ca019ea5f24badd43b7982d6e120[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Feb 21 00:52:14 2023 +0200
+
+    Upload logo CBDA file
+
+[33mcommit defd0149fce1a69e45f4f67d09662cc256727cc1[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Feb 21 00:52:38 2023 +0200
+
+    Upload app.py
+
+[33mcommit b20cc8a674bcb313c2481097a7f61fb15b5c9a87[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Feb 23 22:20:07 2023 +0200
+
+    Refactor app.py
+
+[33mcommit 34e2e53d552fdcf334ea3439b4ee7e533819e2f0[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Feb 23 22:20:38 2023 +0200
+
+    Add Subpages
+
+[33mcommit 46c7669f3fd0ded28f65d9cf463acfafaf429d4d[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Feb 23 22:21:49 2023 +0200
+
+    Refactoring of app.py creating side-bar and animations
+
+[33mcommit 21349b6e61143ca75513ab727ee6cc715c0c51ea[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 02:58:04 2023 +0200
+
+    Update CBDA page & add info for any step
+
+[33mcommit e8ebd97a935b237bab94b4c7f7d943285faeb888[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 02:58:30 2023 +0200
+
+    Update config.toml for custom theme
+
+[33mcommit 711a7913cdafa57a0c5f96f1d781d85e2565c73f[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 02:59:07 2023 +0200
+
+    Update Abou us page with personal info
+
+[33mcommit 9a6cc5d68a97bc02654f08008d2851034701c5b7[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 02:59:26 2023 +0200
+
+    Ypdata dataset page for dataset visualization
+
+[33mcommit 3e8139455faf2bb5d3c42005ece6df107d1e4b84[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 03:00:13 2023 +0200
+
+    Update Algorithms page with textboxes for ml model & vectorizer
+
+[33mcommit aa5fab0278ac8c36ba97786a5d6db6e2b32d9949[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 14:11:52 2023 +0200
+
+    Update line chart
+
+[33mcommit cc7d31c208944f884bbe74b11fdfcdaf27d3da1a[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Sat Feb 25 14:12:40 2023 +0200
+
+    Update contact with mailto:
+
+[33mcommit faed0d20a24908d1e6d7ee491a8cf45524c76485[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 3 01:11:26 2023 +0200
+
+    Upgrade Algorithms
+
+[33mcommit d31fb7dcc6d1f185d813e5f47a8a1fad2ab50693[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 3 01:14:37 2023 +0200
+
+    Upload requirements
+
+[33mcommit 4befba90b17773c1a5c762b9b7555ca9c1f3034b[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 3 01:32:57 2023 +0200
+
+    Import punkt
+
+[33mcommit 8b63613b289f7d445198d57e93c70c0fa48f60fd[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 3 01:34:50 2023 +0200
+
+    Import stopwords
+
+[33mcommit 416e6946f7825e971081627516c159db2c1cf262[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:20:43 2023 +0200
+
+    Comments for buttons
+
+[33mcommit 242bf9b14aa852ab8a3ecca6c7e31f91f15b9d0a[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:48:18 2023 +0200
+
+    Test
+
+[33mcommit b8faae719451d5f96f99b9e26cfcc6dc720cb8e2[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:51:01 2023 +0200
+
+    Test2
+
+[33mcommit 39eb143721afb045617e119443a0ec83ee4098f5[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:54:27 2023 +0200
+
+    Test3
+
+[33mcommit cd204781be29a15ffa47acdf4ca684a00df9dc7d[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:55:48 2023 +0200
+
+    Test4
+
+[33mcommit 011849938846e3fcd8051b41ad9740c7c64b35a9[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:58:05 2023 +0200
+
+    Test5
+
+[33mcommit 3efa532e0fca79437a40dd9006480639fce5f436[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Mon Mar 6 20:59:36 2023 +0200
+
+    Test6
+
+[33mcommit 2bc558fdf07f20e1a0725b188030b589ae879990[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 10 17:36:37 2023 +0200
+
+    Update Pages
+
+[33mcommit 41a897807f1a552a10c7a1bb0f9fe5e59b3152de[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 10 17:50:52 2023 +0200
+
+    Upload requirements file
+
+[33mcommit 271fccc7eeff8995c3cb1986bee5dd98c2d926aa[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 10 18:15:55 2023 +0200
+
+    Fix pages and libraries
+
+[33mcommit 539b89aada8641d29273cdbbe34039e139025bc2[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Wed Mar 15 18:25:07 2023 +0200
+
+    Upload all datasets
+
+[33mcommit fc90948a05fc5cac38e24f9375155bb3ebb1f5a9[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Wed Mar 15 18:25:28 2023 +0200
+
+    Upload pickle files of best model
+
+[33mcommit d5c44797d3f8721eb283cef1022c7a40ad9025b4[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Wed Mar 15 18:25:51 2023 +0200
+
+    Change model files and information
+
+[33mcommit b5476088fbd0a237fdf2676e17c9d162315447fc[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Mar 16 01:52:52 2023 +0200
+
+    Update Algorithms Page with accuracy and warning messages
+
+[33mcommit 9c0a271e0ebb428929e73b6315283e339073b319[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Mar 16 02:38:47 2023 +0200
+
+    Change page title
+
+[33mcommit d20614d86465efe9c7dd70e2537e36b72efdfffd[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Mar 16 02:39:30 2023 +0200
+
+    Change to Datasets Page and Add Datasets Selection
+
+[33mcommit fa3563a974f7f89391cbcd153052370d1cd3ebb1[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Thu Mar 16 02:55:08 2023 +0200
+
+    Update with model's accuracy
+
+[33mcommit 2d6361fb7c2e004550161a228c7ba78a332a3c54[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 17 01:25:13 2023 +0200
+
+    hide visibililty
+
+[33mcommit 5d337052b93453435ffbf4df3852d519499fcea7[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 22:21:23 2023 +0200
+
+    Update Copyright
+
+[33mcommit a2552ec2d28610089a6de1a8cf0c79095121124c[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 22:22:24 2023 +0200
+
+    Drop last used model and vectorizer
+
+[33mcommit db36bb163d60d3632c081709d16ea67a7aeda193[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 23:25:03 2023 +0200
+
+    Icons folder
+
+[33mcommit 58033f3133abf600c1c572f48bf86fbc87838289[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 23:25:33 2023 +0200
+
+    Update Containers
+
+[33mcommit b14bd8960990ca08fddc7e15c19d4d2a372ff3b0[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 23:27:41 2023 +0200
+
+    Update container under textbox
+
+[33mcommit c931676e157a2f2523c1ea97c60b12da3936351c[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 23:46:40 2023 +0200
+
+    Update path to pickle files
+
+[33mcommit 8e13933b190d601ed06f286d3450107a15fd4d8b[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Mar 21 23:47:04 2023 +0200
+
+    Update pickle files for best model
+
+[33mcommit 4b8bc12ab40bc553fca82354c5e5d507724532b3[m
+Author: Ioannis Bakomichalis <giannismpak@outlook.com>
+Date:   Wed Mar 22 00:24:04 2023 +0200
+
+    Upload README.md
+
+[33mcommit 59146cfbb4971bff0a1cd4149548b96de5d7e91f[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Wed Mar 22 00:33:57 2023 +0200
+
+    update logo
+
+[33mcommit ccec71ed4f8ce4c3f84c9632dd2baf2810a34b86[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 24 00:04:58 2023 +0200
+
+    Update README.md
+
+[33mcommit e8f9415e714b07f98b62b56e18eebe7191d37050[m
+Author: Ioannis Bakomichalis <giannismpak@outlook.com>
+Date:   Fri Mar 24 00:05:54 2023 +0200
+
+    Update README.md
+
+[33mcommit f6213231fa7d2e95c7464f3a29425ffb0aceb3ff[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Fri Mar 24 01:29:13 2023 +0200
+
+    Update README.md
+
+[33mcommit bb4f888f701ee3c92a0e94461cf7d71ae068fd16[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Jul 4 17:42:55 2023 +0300
+
+    Fix bugs for scikit-learn
+
+[33mcommit ddbd488ad4974da020618d91b9e24d2c58b84c89[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Mpak1996 <giannismpak@outlook.com>
+Date:   Tue Jul 4 17:43:52 2023 +0300
+
+    Fix bugs for scikit-learn2
