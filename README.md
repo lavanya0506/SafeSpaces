@@ -75,9 +75,6 @@ Then open the local URL shown in your terminal (typically `http://localhost:8501
 Training data is available in the [`Dataset/`](./Dataset) folder.
 *(Add a short note here on the dataset's source and what it contains, e.g., labeled social media comments used to train the classifier.)*
 
-## 🌐 Live Demo
-
-*(If deployed on Streamlit Cloud, add the live app link here, e.g.: https://safespaces.streamlit.app)*
 
 ## 🔮 Future Improvements
 
